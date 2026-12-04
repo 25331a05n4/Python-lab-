@@ -1,0 +1,12 @@
+a = 11
+b = 'A'
+c = 87.5
+d = "Abcd"
+print(type(a))
+print(a)
+print(type(b))
+print(b)
+print(type(c))
+print(c)
+print(type(d))
+print(d)
